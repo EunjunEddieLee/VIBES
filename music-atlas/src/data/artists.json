@@ -1,0 +1,282 @@
+[
+  {
+    "id": "yorushika",
+    "name": "요루시카",
+    "nameEn": "Yorushika",
+    "scene": "jpop",
+    "coords": [-6.8, 3.6, 2.4],
+    "constellation": "서사의 밤",
+    "tags": ["클린 텔레캐스터", "여름 노스탤지어", "문학 록"],
+    "soundNote": "투명하게 튕기는 클린 톤 기타 아르페지오와 건조한 스네어 위에 서늘하고 맑은 보컬이 겹쳐집니다. 한 편의 단편 소설처럼 절제된 빌드업과 후렴의 개방감이 돋보입니다.",
+    "tracks": [
+      { "title": "ただ君に晴れ (그저 네게 맑아라)", "query": "ヨルシカ ただ君に晴れ" },
+      { "title": "春泥棒 (봄도둑)", "query": "ヨルシカ 春泥棒" },
+      { "title": "言って。(말해줘.)", "query": "ヨルシカ 言って。" }
+    ],
+    "relations": [
+      { "targetId": "tuyu", "reason": "질주하는 클린 기타 리프와 청춘의 어둠을 파고드는 정서" },
+      { "targetId": "yoasobi", "reason": "문학·스토리텔링을 선명한 밴드와 피아노 팝으로 옮기는 문법" },
+      { "targetId": "the-black-skirts", "reason": "과장 없는 기타 톤과 시적인 노스탤지어를 품은 가사 세계" }
+    ]
+  },
+  {
+    "id": "zutomayo",
+    "name": "즛토마요",
+    "nameEn": "ZUTOMAYO",
+    "scene": "jpop",
+    "coords": [-3.2, -1.4, -5.2],
+    "constellation": "네온 리프",
+    "tags": ["슬랩 베이스", "네온 펑크팝", "고밀도 편곡"],
+    "soundNote": "탄력 넘치는 슬랩 베이스와 날카로운 피아노·브라스 프레이즈가 쉴 틈 없이 교차하는 고밀도 사운드입니다. 변칙적인 리듬 전환 속에서도 ACA네의 하이톤 보컬이 선명한 중심을 잡습니다.",
+    "tracks": [
+      { "title": "秒針を噛む (초침을 깨물다)", "query": "ずっと真夜中でいいのに。 秒針を噛む" },
+      { "title": "お勉強しといてよ (공부해 둬)", "query": "ずっと真夜中でいいのに。 お勉強しといてよ" },
+      { "title": "残機 (잔기)", "query": "ずっと真夜中でいいのに。 残機" }
+    ],
+    "relations": [
+      { "targetId": "king-gnu", "reason": "블랙 뮤직 기반의 치밀한 그루브와 폭발적인 편곡 밀도" },
+      { "targetId": "yoasobi", "reason": "인터넷 씬 감각의 빠른 BPM과 촘촘한 피아노·신스 프레이징" },
+      { "targetId": "silica-gel", "reason": "예측을 비트는 전개와 빈틈없이 직조된 입체적 사운드 디자인" }
+    ]
+  },
+  {
+    "id": "tuyu",
+    "name": "츠유",
+    "nameEn": "TUYU",
+    "scene": "jpop",
+    "coords": [-7.5, 5.2, -3.4],
+    "constellation": "서사의 밤",
+    "tags": ["속주 기타 커팅", "다크 팝록", "질주감"],
+    "soundNote": "면도날처럼 예리한 커팅 기타와 고속 피아노가 팽팽한 긴장감을 밀어붙이는 기타 록입니다. 밝고 경쾌한 멜로디 라인 아래 짙은 그늘과 감정의 낙차를 대비시키는 편곡이 인상적입니다.",
+    "tracks": [
+      { "title": "くらべられっ子 (비교당하는 아이)", "query": "ツユ くらべられっ子" },
+      { "title": "やっぱり雨は降るんだね (역시 비는 내리는구나)", "query": "ツユ やっぱり雨は降るんだね" },
+      { "title": "泥の分際で私だけの大切を奪おうだなんて", "query": "ツユ 泥の分際で私だけの大切を奪おうだなんて" }
+    ],
+    "relations": [
+      { "targetId": "yorushika", "reason": "선명한 기타 리프 중심의 편곡과 서정적이면서도 날 선 고백" },
+      { "targetId": "yoasobi", "reason": "보컬로이드 문법에서 뻗어 나온 촘촘한 멜로디 도약과 속도감" },
+      { "targetId": "thornapple", "reason": "날카로운 기타 프레이즈로 불면과 불안의 감정을 끌어올리는 결" }
+    ]
+  },
+  {
+    "id": "king-gnu",
+    "name": "킹누",
+    "nameEn": "King Gnu",
+    "scene": "jpop",
+    "coords": [-0.8, 1.1, -6.8],
+    "constellation": "네온 리프",
+    "tags": ["도쿄 카오틱 록", "트윈 보컬", "네오 소울·그런지"],
+    "soundNote": "거친 퍼즈 기타와 묵직한 힙합·네오 소울 리듬, 클래식 현악이 충돌하며 거대한 스케일을 만듭니다. 메가폰을 거친 거친 창법과 팔세토를 오가는 트윈 보컬의 극적인 대비가 시그니처입니다.",
+    "tracks": [
+      { "title": "白日 (백일)", "query": "King Gnu 白日" },
+      { "title": "逆夢 (역몽)", "query": "King Gnu 逆夢" },
+      { "title": "一途 (일도)", "query": "King Gnu 一途" }
+    ],
+    "relations": [
+      { "targetId": "silica-gel", "reason": "장르의 경계를 허무는 육중한 리프와 압도적인 프로덕션 스케일" },
+      { "targetId": "zutomayo", "reason": "재즈·펑크의 복잡성을 대중적인 훅으로 승화시키는 편곡 감각" },
+      { "targetId": "se-so-neon", "reason": "빈티지한 디스토션 질감과 끈적한 블랙 뮤직 그루브의 접점" }
+    ]
+  },
+  {
+    "id": "back-number",
+    "name": "백넘버",
+    "nameEn": "back number",
+    "scene": "jpop",
+    "coords": [-4.4, 4.9, 5.6],
+    "constellation": "서사의 밤",
+    "tags": ["오버드라이브 발라드", "3피스 밴드", "겨울 감성"],
+    "soundNote": "과장 없는 3피스 밴드 사운드에 따뜻한 오버드라이브 기타와 현악을 얹어 멜로디의 호흡을 또렷이 살립니다. 시미즈 이요리의 호소력 짙은 톤이 후렴에서 묵직한 잔향을 남깁니다.",
+    "tracks": [
+      { "title": "水平線 (수평선)", "query": "back number 水平線" },
+      { "title": "クリスマスソング (Christmas Song)", "query": "back number クリスマスソング" },
+      { "title": "高嶺の花子さん (타카네노 하나코상)", "query": "back number 高嶺の花子さん" }
+    ],
+    "relations": [
+      { "targetId": "official-hige-dandism", "reason": "가슴을 울리는 서정적 멜로디 라인과 탄탄한 팝-록 송라이팅" },
+      { "targetId": "yorushika", "reason": "담백한 기타 스트로크 위에 스며드는 애틋한 회상과 여운" },
+      { "targetId": "the-black-skirts", "reason": "꾸밈없는 밴드 편성으로 사랑의 쓸쓸함을 그려내는 정서적 공명" }
+    ]
+  },
+  {
+    "id": "yoasobi",
+    "name": "요아소비",
+    "nameEn": "YOASOBI",
+    "scene": "jpop",
+    "coords": [-9.2, 1.4, -1.8],
+    "constellation": "서사의 밤",
+    "tags": ["신스·피아노 팝", "고속 스타카토", "스토리텔링"],
+    "soundNote": "유리알처럼 선명한 피아노 스타카토와 정교하게 압축된 신스 베이스, 잦은 전조가 쾌감을 만듭니다. 디지털 프로덕션의 정밀함과 생동감 있는 밴드 앙상블을 결합한 현대적 도심 사운드입니다.",
+    "tracks": [
+      { "title": "夜に駆ける (밤을 달리다)", "query": "YOASOBI 夜に駆ける" },
+      { "title": "群青 (군청)", "query": "YOASOBI 群青" },
+      { "title": "アイドル (아이돌)", "query": "YOASOBI アイドル" }
+    ],
+    "relations": [
+      { "targetId": "yorushika", "reason": "이야기에서 출발한 가사 세계와 청량하게 뻗어 나가는 후렴" },
+      { "targetId": "zutomayo", "reason": "빠른 리듬의 밀도와 다채로운 건반·신스 텍스처의 활용" },
+      { "targetId": "official-hige-dandism", "reason": "화려한 전조와 세련된 팝 어레인지로 완성하는 압도적 캐치함" }
+    ]
+  },
+  {
+    "id": "official-hige-dandism",
+    "name": "오피셜히게단디즘",
+    "nameEn": "Official HIGE DANdism",
+    "scene": "jpop",
+    "coords": [-5.1, -2.9, 1.9],
+    "constellation": "네온 리프",
+    "tags": ["피아노 팝록", "블랙 컨템포러리", "화려한 브라스"],
+    "soundNote": "가스펠·소울에 뿌리를 둔 풍성한 피아노 보이싱과 생동감 있는 브라스 섹션이 황금빛 사운드를 빚습니다. 넓은 음역대를 매끄럽게 넘나드는 보컬과 치밀한 화성 진행이 탁월합니다.",
+    "tracks": [
+      { "title": "Pretender", "query": "Official髭男dism Pretender" },
+      { "title": "Subtitle", "query": "Official髭男dism Subtitle" },
+      { "title": "ミックスナッツ (Mixed Nuts)", "query": "Official髭男dism ミックスナッツ" }
+    ],
+    "relations": [
+      { "targetId": "back-number", "reason": "일상의 감정을 드라마틱한 코러스로 확장하는 멜로디 감각" },
+      { "targetId": "yoasobi", "reason": "세련된 화성 변주와 치밀한 팝 편곡의 완성도" },
+      { "targetId": "jannabi", "reason": "건반과 코러스가 이끄는 풍성한 편곡과 극적인 서사 전개" }
+    ]
+  },
+  {
+    "id": "silica-gel",
+    "name": "실리카겔",
+    "nameEn": "Silica Gel",
+    "scene": "kband",
+    "coords": [3.4, 0.8, -5.4],
+    "constellation": "몽환의 성운",
+    "tags": ["네오 사이키델릭", "모듈러 신스", "입체 리프"],
+    "soundNote": "날카롭게 쪼개지는 기타 리프와 압도적인 서브 베이스, 아날로그 신시사이저가 입체적인 공간감을 구축합니다. 몽환적인 도입부에서 폭발적인 클라이맥스로 치닫는 다이내믹이 압권입니다.",
+    "tracks": [
+      { "title": "NO PAIN", "query": "실리카겔 NO PAIN" },
+      { "title": "Tik Tak Tok (feat. So!YoON!)", "query": "실리카겔 Tik Tak Tok" },
+      { "title": "Desert Eagle", "query": "실리카겔 Desert Eagle" }
+    ],
+    "relations": [
+      { "targetId": "king-gnu", "reason": "장르 문법을 해체하고 재조립하는 강렬한 사운드 아키텍처" },
+      { "targetId": "thornapple", "reason": "긴장감 넘치는 기타 텍스처와 몽환적이고 서늘한 몰입감" },
+      { "targetId": "se-so-neon", "reason": "사이키델릭한 기타 질감과 동시대 한국 밴드 씬의 실험적 교감" }
+    ]
+  },
+  {
+    "id": "the-black-skirts",
+    "name": "검정치마",
+    "nameEn": "The Black Skirts",
+    "scene": "kband",
+    "coords": [2.1, 3.8, 5.9],
+    "constellation": "노스탤지어의 등대",
+    "tags": ["로파이 코러스 기타", "인디 로맨티시즘", "빈티지 질감"],
+    "soundNote": "은은한 코러스와 리버브가 걸린 따뜻한 로파이 기타 톤이 새벽 공기를 닮은 여운을 만듭니다. 담담하게 읊조리는 보컬과 아메리칸 인디 특유의 나른한 리듬이 깊은 향수를 자극합니다.",
+    "tracks": [
+      { "title": "EVERYTHING", "query": "검정치마 EVERYTHING" },
+      { "title": "기다린 만큼, 더", "query": "검정치마 기다린 만큼, 더" },
+      { "title": "나랑 아니면", "query": "검정치마 나랑 아니면" }
+    ],
+    "relations": [
+      { "targetId": "jannabi", "reason": "아날로그 질감의 로맨티시즘과 시적인 한국어 가사의 정서" },
+      { "targetId": "back-number", "reason": "절제된 밴드 사운드 속에서 오래 남는 사랑의 잔향" },
+      { "targetId": "yorushika", "reason": "투명하고 쓸쓸한 기타 톤으로 밤의 풍경을 그려내는 감성" }
+    ]
+  },
+  {
+    "id": "thornapple",
+    "name": "쏜애플",
+    "nameEn": "THORNAPPLE",
+    "scene": "kband",
+    "coords": [5.8, 4.2, -2.2],
+    "constellation": "몽환의 성운",
+    "tags": ["포스트펑크 기타", "서늘한 불협화음", "시적 록"],
+    "soundNote": "날카로운 트레몰로 피킹과 팽팽하게 맞물리는 두 대의 기타가 미로 같은 긴장감을 엮어냅니다. 몽환적인 리버브를 뚫고 나오는 윤성현의 처연한 보컬이 어두운 서사에 생기를 불어넣습니다.",
+    "tracks": [
+      { "title": "시퍼런 봄", "query": "쏜애플 시퍼런 봄" },
+      { "title": "아지랑이", "query": "쏜애플 아지랑이" },
+      { "title": "빨간 피터", "query": "쏜애플 빨간 피터" }
+    ],
+    "relations": [
+      { "targetId": "silica-gel", "reason": "치밀한 기타 레이어링과 어둠 속에서 팽창하는 사이키델릭 텐션" },
+      { "targetId": "tuyu", "reason": "날 선 기타 프레이즈와 위태로운 내면을 밀어붙이는 감정선" },
+      { "targetId": "surl", "reason": "단단한 밴드 앙상블 위에 얹히는 예리한 기타 멜로디" }
+    ]
+  },
+  {
+    "id": "se-so-neon",
+    "name": "새소년",
+    "nameEn": "SE SO NEON",
+    "scene": "kband",
+    "coords": [3.9, -2.4, -0.6],
+    "constellation": "새벽의 잔향",
+    "tags": ["빈티지 퍼즈", "블루스·로파이 록", "중저음 보컬"],
+    "soundNote": "거칠고 따뜻한 빈티지 퍼즈 기타와 묵직한 블루스 리듬이 절묘한 여백을 남기며 흐릅니다. 나른함과 카리스마를 오가는 황소윤의 중저음 보컬이 몽환적인 파도처럼 공간을 채웁니다.",
+    "tracks": [
+      { "title": "긴 꿈", "query": "새소년 긴 꿈" },
+      { "title": "파도", "query": "새소년 파도" },
+      { "title": "난춘 (亂春)", "query": "새소년 난춘" }
+    ],
+    "relations": [
+      { "targetId": "hyukoh", "reason": "건조한 빈티지 리듬과 여백의 미학을 품은 서울 인디 사운드" },
+      { "targetId": "silica-gel", "reason": "사이키델릭한 기타 톤과 날것의 라이브 에너지를 공유하는 궤도" },
+      { "targetId": "king-gnu", "reason": "퍼즈 질감과 블루지한 그루브가 빚어내는 짙은 밤의 무드" }
+    ]
+  },
+  {
+    "id": "hyukoh",
+    "name": "혁오",
+    "nameEn": "HYUKOH",
+    "scene": "kband",
+    "coords": [7.2, -1.3, 2.8],
+    "constellation": "새벽의 잔향",
+    "tags": ["미니멀 그루브", "인디 소울", "스페이시 리버브"],
+    "soundNote": "군더더기를 덜어낸 드라이한 드럼과 둥근 베이스 라인, 공간감 짙은 클린 기타가 느슨하면서도 단단한 그루브를 만듭니다. 오혁의 거칠고 허스키한 음색이 공허한 청춘의 온도를 그대로 전합니다.",
+    "tracks": [
+      { "title": "TOMBOY", "query": "혁오 TOMBOY" },
+      { "title": "위잉위잉", "query": "혁오 위잉위잉" },
+      { "title": "와리가리", "query": "혁오 와리가리" }
+    ],
+    "relations": [
+      { "targetId": "se-so-neon", "reason": "여백을 살린 빈티지 믹싱과 몽환적인 청춘의 정서" },
+      { "targetId": "surl", "reason": "건조하면서도 탄력 있는 리듬 섹션과 담백한 기타 톤" },
+      { "targetId": "jannabi", "reason": "아날로그한 감수성으로 세대의 공기를 포착하는 밴드 사운드" }
+    ]
+  },
+  {
+    "id": "jannabi",
+    "name": "잔나비",
+    "nameEn": "JANNABI",
+    "scene": "kband",
+    "coords": [4.8, 1.5, 7.2],
+    "constellation": "노스탤지어의 등대",
+    "tags": ["70s 아날로그 오르간", "빈티지 팝록", "서정적 합창"],
+    "soundNote": "어쿠스틱 기타 스트로크와 빈티지 오르간, 따뜻한 현악 편곡이 1970년대 극장 같은 서정성을 펼쳐냅니다. 연극적으로 고조되는 보컬과 떼창을 부르는 서사적인 멜로디가 매력적입니다.",
+    "tracks": [
+      { "title": "주저하는 연인들을 위해", "query": "잔나비 주저하는 연인들을 위해" },
+      { "title": "뜨거운 여름밤은 가고 남은 건 볼품없지만", "query": "잔나비 뜨거운 여름밤은 가고 남은 건 볼품없지만" },
+      { "title": "사랑하긴 했었나요 스쳐가는 인연이었나요", "query": "잔나비 사랑하긴 했었나요" }
+    ],
+    "relations": [
+      { "targetId": "the-black-skirts", "reason": "시간이 바랜 필름처럼 아련한 레트로 로맨티시즘" },
+      { "targetId": "hyukoh", "reason": "아날로그 사운드 질감과 진솔한 청춘의 회고" },
+      { "targetId": "official-hige-dandism", "reason": "건반 중심의 풍성한 편곡과 벅차오르는 코러스 아치" }
+    ]
+  },
+  {
+    "id": "surl",
+    "name": "Surl",
+    "nameEn": "SURL",
+    "scene": "kband",
+    "coords": [6.1, -4.6, -3.5],
+    "constellation": "새벽의 잔향",
+    "tags": ["브릿팝 기타", "개러지 추진력", "청량한 앙상블"],
+    "soundNote": "찰랑거리는 브릿팝 계열의 기타 톤과 거침없이 앞으로 나아가는 리듬 섹션이 상쾌한 긴장감을 만듭니다. 담백한 로우파이 감성부터 폭발적인 기타 솔로까지 라이브 지향적 다이내믹이 살아 있습니다.",
+    "tracks": [
+      { "title": "눈 (Snow)", "query": "SURL 눈 Snow" },
+      { "title": "Dry Flower", "query": "SURL Dry Flower" },
+      { "title": "열기구", "query": "SURL 열기구" }
+    ],
+    "relations": [
+      { "targetId": "hyukoh", "reason": "담백한 보컬 톤과 탄탄하게 맞물리는 인디 록 리듬" },
+      { "targetId": "thornapple", "reason": "기타 중심의 입체적인 앙상블과 서늘한 계절감" },
+      { "targetId": "zutomayo", "reason": "경쾌하게 튀어 오르는 리듬 섹션과 세련된 기타 커팅" }
+    ]
+  }
+]
